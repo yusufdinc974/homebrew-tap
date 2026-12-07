@@ -20,7 +20,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       CASK: Casks/linguareader.rb
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Find the latest release
         id: latest
@@ -57,7 +57,7 @@ jobs:
 
       - name: Install test
         if: steps.latest.outputs.update == 'true'
-        run: .github/scripts/install-test.sh
+        run: bash .github/scripts/install-test.sh
 
       - name: Commit
         if: steps.latest.outputs.update == 'true'

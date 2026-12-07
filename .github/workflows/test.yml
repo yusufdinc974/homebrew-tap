@@ -10,5 +10,5 @@ jobs:
   install:
     runs-on: macos-latest
     steps:
-      - uses: actions/checkout@v4
-      - run: .github/scripts/install-test.sh
+      - uses: actions/checkout@v5
+      - run: bash .github/scripts/install-test.sh
