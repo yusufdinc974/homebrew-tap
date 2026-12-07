@@ -13,7 +13,7 @@ cask "linguareader" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "LinguaReader.app"
 
@@ -21,9 +21,8 @@ cask "linguareader" do
   # Gatekeeper refuses to open it while the download quarantine flag is set.
   # This removes that flag from LinguaReader.app only. It is the only command
   # this cask runs.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/LinguaReader.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/LinguaReader.app"]
   end
 
   uninstall quit: "com.linguareader.app"

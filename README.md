@@ -14,7 +14,7 @@ Homebrew 6 asks you to trust casks from taps outside Homebrew. Installing with t
 
 ## About the quarantine step
 
-LinguaReader is ad-hoc signed but not notarized by Apple yet, so macOS blocks it when it carries the download quarantine flag. The cask's `postflight` runs one command, `xattr -dr com.apple.quarantine` on `LinguaReader.app`, so it opens normally. You can read it in [`Casks/linguareader.rb`](Casks/linguareader.rb) before installing.
+LinguaReader is ad-hoc signed but not notarized by Apple yet, so macOS blocks it when it carries the download quarantine flag. The cask's `postflight_steps` runs one command, `xattr -dr com.apple.quarantine` on `LinguaReader.app`, so it opens normally. You can read it in [`Casks/linguareader.rb`](Casks/linguareader.rb) before installing.
 
 ## How it stays up to date
 
