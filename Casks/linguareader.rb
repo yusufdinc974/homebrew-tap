@@ -1,6 +1,6 @@
 cask "linguareader" do
-  version "1.4.2"
-  sha256 "83a28fbd7660804a858f15da79e14b488e3fa740d71859794e45c4a196425ca6"
+  version "1.4.3"
+  sha256 "fa7cfe0e33a819e1a48d2f6abe8c805c0767dc8f6b3e91fc31fb585bf6f185c0"
 
   url "https://github.com/yusufdinc974/LinguaReader/releases/download/v#{version}/LinguaReader-#{version}-arm64.dmg"
   name "LinguaReader"
